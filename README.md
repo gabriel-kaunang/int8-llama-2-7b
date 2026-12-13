@@ -61,3 +61,5 @@ Measured on a Quadro RTX 6000 after one warm-up pass per batch size:
 | 16 | 256 | 24.639 | 10.390 | 165.712 |
 | 32 | 256 | 13.072 | 19.584 | 312.352 |
 | 64 | 256 | 8.532 | 30.005 | 478.559 |
+
+TODO: Performance can be better, improve later
