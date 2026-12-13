@@ -1,0 +1,6 @@
+numpy
+onnx
+transformers<5
+pyarrow
+huggingface_hub
+safetensors
